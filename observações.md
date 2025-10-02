@@ -15,3 +15,7 @@
 - armazenar token como variável de ambiente
 - adicionar respostas adequadas a cada requisiçao
 - verificar se a lógica das requisições estão corretas
+
+# Dúvidas
+- o que é cors config?
+- 
