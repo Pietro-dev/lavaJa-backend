@@ -1,5 +1,7 @@
-package com.example.lavaJa.domain.usuario;
+package com.example.lavaJa.domain.lavaRapido;
 
+import com.example.lavaJa.domain.agendamento.Agendamento;
+import com.example.lavaJa.domain.servico.Servico;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -18,34 +20,34 @@ public class LavaRapido{
     @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
 
-    @Column(unique = true, nullable = false)
+    @Column
     private String razaoSocial;
 
-    @Column(unique = true, nullable = false)
+    @Column
     private String email;
 
-    @Column(unique = true, nullable = false)
+    @Column
     private String senha;
 
-    @Column(unique = true, nullable = false)
+    @Column
     private String telefone;
 
-    @Column(unique = true)
+    @Column
     private String enderecoRua;
 
-    @Column(unique = true)
+    @Column
     private String enderecoNumero;
 
-    @Column(unique = true)
+    @Column
     private String enderecoBairro;
 
-    @Column(unique = true)
+    @Column
     private String enderecoCidade;
 
-    @Column(unique = true)
+    @Column
     private String enderecoCEP;
 
-    @Column(unique = true)
+    @Column
     private String enderecoUF;
 
     @OneToMany(mappedBy = "lavaRapido", cascade = CascadeType.ALL, orphanRemoval = true)

@@ -1,4 +1,7 @@
 package com.example.lavaJa.repositories;
 
-public class LavaRapidoRepository {
+import com.example.lavaJa.domain.lavaRapido.LavaRapido;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface LavaRapidoRepository extends JpaRepository <LavaRapido, String> {
 }

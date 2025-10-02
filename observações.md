@@ -18,4 +18,33 @@
 
 # Dúvidas
 - o que é cors config?
-- 
+- Anottation @Bean
+  - Anotação usada para permitir que o Spring instâncie determinada classe.
+
+# SecurityConfig
+@Configuration, define a classe como uma classe de configuração
+@EnableWebSecurity, sinaliza e informa ao Spring security que vamos habilitar as configurações web e que vamos fazer as definições dentro desta classe.
+
+Classe onde desabilitamos as configurações padrões do Spring security e criamos as nossas próprias configurações de segurança
+
+## Security filter chain
+corrente de filtros de segurança
+
+filtros são: os métodos que iremos chamar para verificar se um usuário está apto os não para fazer determinada requisição na aplicação. Esse método, o SecurityFilterChain(HttpSecurity httpSecurity) recebe um http security, onde, dentro desse http iremos criar os filtros de segurança da aplicação.
+
+Nas configurações e definições de filtros de segurança, podemos bloquear todos os acessos a qualquer endpoint, ou, liberar acessos de acordo com as permissões do usuário. 
+
+### Autenticação Statefull vs Stateless
+- Na autenticação statefull, nós armazenamos as informações da sessão do usuário, o servidor armazena todas as sessões que estão ativas
+- Na autenticação Stateless, a autenticação é feita via token.
+
+O padrão das aplicações REST é usar a autenticação Stateless. Esse padrão (stateless) também é o mais utilizado na web. Desse forma, não armazenamos informações da sessão no servidor. Apenas um token.
+
+# Implementações futuras
+- Comentários e avaliações
+- dados adicionais do usuário para contato, como telefone, whatsapp
+- integração com o whatsapp, para notificar o usuário sobre o status do serviço, cancelamento do serviço, promoções...
+- inserir dados do veículo no cadastro de usuários. Para usar esses dados no agendamento.
+
+
+

@@ -1,5 +1,8 @@
-package com.example.lavaJa.domain.usuario;
+package com.example.lavaJa.domain.agendamento;
 
+import com.example.lavaJa.domain.lavaRapido.LavaRapido;
+import com.example.lavaJa.domain.servico.Servico;
+import com.example.lavaJa.domain.usuario.Usuario;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -29,9 +32,9 @@ public class Agendamento {
     @JoinColumn(name = "servico_id")
     private Servico servico; // Agora referencia o serviço específico
 
-    @Column(unique = true, nullable = false)
+    @Column
     private LocalDateTime dataAgendamento;
 
     @Enumerated(EnumType.STRING)
-    private ServicoStatus status = ServicoStatus.AGENDADO;
+    private AgendamentoStatus status = AgendamentoStatus.AGENDADO;
 }

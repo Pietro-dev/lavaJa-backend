@@ -1,5 +1,7 @@
-package com.example.lavaJa.domain.usuario;
+package com.example.lavaJa.domain.servico;
 
+import com.example.lavaJa.domain.lavaRapido.LavaRapido;
+import com.example.lavaJa.domain.agendamento.Agendamento;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -17,21 +19,21 @@ import java.util.List;
 public class Servico {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private String ig;
+    private String id;
 
-    @Column(unique = true,nullable = false)
+    @Column
     private String nome;
 
-    @Column(unique = true,nullable = false)
+    @Column
     private String descricao;
 
-    @Column(unique = true,nullable = false)
+    @Column
     private BigDecimal preco;
 
-    @Column(unique = true,nullable = false)
+    @Column
     private Integer duracaoEmMinutos;
 
-    @Column(unique = true, nullable = false)
+    @Column
     private boolean ativo = true;
 
     @ManyToOne

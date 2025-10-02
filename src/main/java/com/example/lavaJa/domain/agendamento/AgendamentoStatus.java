@@ -1,6 +1,6 @@
-package com.example.lavaJa.domain.usuario;
+package com.example.lavaJa.domain.agendamento;
 
-public enum ServicoStatus {
+public enum AgendamentoStatus {
     CONCLUIDO,
     CANCELADO,
     AGENDADO,
