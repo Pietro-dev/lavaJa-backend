@@ -2,6 +2,7 @@ package com.example.lavaJa.domain.lavaRapido;
 
 import com.example.lavaJa.domain.agendamento.Agendamento;
 import com.example.lavaJa.domain.servico.Servico;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -50,9 +51,10 @@ public class LavaRapido{
     @Column
     private String enderecoUF;
 
-    @OneToMany(mappedBy = "lavaRapido", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<Servico> servicos = new ArrayList<>();
+    @OneToMany(mappedBy = "lavaRapido", cascade = CascadeType.ALL)
+    @JsonManagedReference
+    private List<Servico> servicos;
 
-    @OneToMany(mappedBy = "lavaRapido")
-    private List<Agendamento> agendamentos = new ArrayList<>();
+    @OneToMany(mappedBy = "lavaRapido", cascade = CascadeType.ALL)
+    private List<Agendamento> agendamentos;
 }

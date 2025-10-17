@@ -30,7 +30,7 @@ public class Agendamento {
 
     @ManyToOne
     @JoinColumn(name = "servico_id")
-    private Servico servico; // Agora referencia o serviço específico
+    private Servico servico;
 
     @Column
     private LocalDateTime dataAgendamento;

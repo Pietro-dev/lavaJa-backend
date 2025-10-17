@@ -1,9 +1,9 @@
 package com.example.lavaJa.controllers;
 
 import com.example.lavaJa.domain.usuario.Usuario;
-import com.example.lavaJa.dto.UsuarioLoginRequestDTO;
-import com.example.lavaJa.dto.UsuarioCadastroRequestDTO;
-import com.example.lavaJa.dto.UsuarioTokenResponseDTO;
+import com.example.lavaJa.dto.UsuarioDTOs.UsuarioLoginRequestDTO;
+import com.example.lavaJa.dto.UsuarioDTOs.UsuarioCadastroRequestDTO;
+import com.example.lavaJa.dto.UsuarioDTOs.UsuarioTokenResponseDTO;
 import com.example.lavaJa.infra.security.TokenService;
 import com.example.lavaJa.repositories.UsuarioRepository;
 import lombok.RequiredArgsConstructor;

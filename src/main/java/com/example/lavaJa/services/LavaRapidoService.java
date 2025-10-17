@@ -6,6 +6,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 @Service
 public class LavaRapidoService {
     @Autowired
@@ -19,5 +21,9 @@ public class LavaRapidoService {
         lavaRapido.setSenha(senhaCriptografada);
 
         return lavaRapidoRepository.save(lavaRapido);
+    }
+
+    public Optional<LavaRapido> obterPorId(String id){
+        return lavaRapidoRepository.findById(id);
     }
 }

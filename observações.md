@@ -5,7 +5,11 @@
 - ~~criar crud de usuários~~
  
 # Próximos passos
-- CRUD de usuários implementado (com DTOs).
+- ~~CRUD de usuários~~
+- ~~CRUD lava rápidos~~
+- CRUD serviços (lógica de cadastrar serviços dentro de um lava-rápido e verificar se esse lava rápido existe)
+- CRUD agendamentos (o cadastro de agendamentos deve verificar se o serviço e o lava-rápido existem)
+- Implementação DTO
 - ~~Exclusão de usuários em conformidade com LGPD (remoção/anonimização).~~
 - Frontend básico de login consumindo a API.
 - 

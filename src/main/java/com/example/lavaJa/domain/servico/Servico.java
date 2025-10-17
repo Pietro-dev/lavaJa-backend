@@ -2,6 +2,7 @@ package com.example.lavaJa.domain.servico;
 
 import com.example.lavaJa.domain.lavaRapido.LavaRapido;
 import com.example.lavaJa.domain.agendamento.Agendamento;
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
@@ -39,9 +40,9 @@ public class Servico {
 
     @ManyToOne
     @JoinColumn(name = "lava_rapido_id")
-    @JsonIgnore
+    @JsonBackReference
     private LavaRapido lavaRapido;
 
-    @OneToMany(mappedBy = "servico")
+    @OneToMany(mappedBy = "servico", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Agendamento> agendamentos = new ArrayList<>();
 }

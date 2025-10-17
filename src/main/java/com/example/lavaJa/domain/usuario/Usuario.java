@@ -39,7 +39,7 @@ public class Usuario implements UserDetails {
     @Column
     private UsuarioRole role = UsuarioRole.CLIENTE;
 
-    @OneToMany(mappedBy = "usuario")
+    @OneToMany(mappedBy = "usuario", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Agendamento> agendamentos = new ArrayList<>();
 
     @Override
